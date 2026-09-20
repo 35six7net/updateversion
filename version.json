@@ -1,29 +1,30 @@
 {
   "channel": "prod",
-  "latestVersion": "2.9.17",
+  "latestVersion": "2.9.38",
   "minSupportedVersion": "2.7.4",
   "forceUpdate": false,
-  "publishedAt": "2026-09-06T03:40:43+08:00",
+  "publishedAt": "2026-09-20T13:07:12+08:00",
   "download": {
     "label": "下載最新 USFA Extension",
-    "url": "https://lyreco-my.sharepoint.com/:u:/p/chchan/IQBvdxpsSsGjRopxpkGIZK_xARIopZ5ZQi-Y8xIJFk7fYRg?e=Z5VeZY"
+    "url": "https://lyreco-my.sharepoint.com/:u:/p/chchan/IQCH6EkjOi5sS50JfGW30yrtAVihCoEm_b35wYayEx9xnaI?e=giswlp"
   },
   "links": {
     "releaseNotesUrl": "https://github.com/your-org/usfa-extension/releases/latest",
     "helpUrl": "https://your-internal-wiki/usfa-extension-update-guide"
   },
-  "message": "v2.9.17（9/6）：Appointment Fact Finding 對齊原生 USFA，並改善 Contact 記錄及小型報價流程。",
+  "message": "v2.9.38（9/20）：修正 Appointment BPF Result／Reason 配對，並統一 Personal Notes 的 Open Opportunities 與 Invoiced Sales KPI 分組。",
   "highlights": [
-    "【9/5】🔍 Appointment Fact Finding 欄位及 Choice metadata 對齊原生 USFA",
-    "【9/5】🏢 Fact Finding 支援 HKD Currency 及 Main supplier lookup",
-    "【9/5】📝 Fact Find Notes 改為自然 Sales meeting summary",
-    "【9/5】♻️ 可建立新 Fact Find 或更新同 Account／Category 最近一份",
-    "【9/5】👤 Contact 記錄分為接觸結果、目前進度及下一步",
-    "【9/5】⚡ Contact 記錄新增極速、標準及詳細三種模式",
-    "【9/5】🧾 小型報價以獨立段落寫入 Contact Notes，避免重複明細",
-    "【9/3】✅ Quick／Bulk Create Contact 加强 Account、Email 及重複資料驗證",
-    "【9/3】💰 小型報價 Total 回填 Opportunity First Order Value",
-    "【9/3】🎯 Close Opportunity Won／Lost 必填欄位對齊原生表單",
-    "【9/3】📋 Bulk Edit Opportunity 支援逐行及一鍵設定 Final Offer"
+    "【9/20】✅ Appointment BPF Bulk Edit／Complete 每行 Result 與 Reason 正確配對",
+    "【9/20】🧹 移除 Open Opportunities／Invoiced Sales KPI 方括號技術標記",
+    "【9/20】📦 多行 Customer Need、商品資料及 Expected Close Date 保持同組並清理舊殘留",
+    "【9/20】🗓️ 月份銷售固定顯示 01 至當前月份，包括 0 銷售月份",
+    "【9/20】➕➖ 月份增長／流失以 +／- 百分比清晰顯示",
+    "【9/20】🧩 Personal Notes 原生 Activity Grid 空白 cell 自動補載",
+    "【9/20】🚫 Exclusion dates 支援 Mon 至 Sun weekday 排除",
+    "【9/20】📈 Product 增長／流失 Top 5 及 Section Top 3 對比",
+    "【9/20】✂️ Personal Notes 寫入內容強制控制於 2,000 字內",
+    "【9/20】📅 Auto Schedule 逐 Account 更新 Invoiced Sales KPI",
+    "【9/20】📊 Bulk Create 逐 Account 寫入專屬 Invoiced Sales KPI",
+    "【9/19】🔄 每次排程重新檢查 Open Opportunity 狀態"
   ]
 }
