@@ -1,30 +1,26 @@
 {
   "channel": "prod",
-  "latestVersion": "2.9.38",
+  "latestVersion": "2.9.39",
   "minSupportedVersion": "2.7.4",
   "forceUpdate": false,
-  "publishedAt": "2026-09-20T13:07:12+08:00",
+  "publishedAt": "2026-10-05T10:33:10+08:00",
   "download": {
     "label": "下載最新 USFA Extension",
-    "url": "https://lyreco-my.sharepoint.com/:u:/p/chchan/IQCH6EkjOi5sS50JfGW30yrtAVihCoEm_b35wYayEx9xnaI?e=giswlp"
+    "url": "https://lyreco-my.sharepoint.com/:u:/p/chchan/IQD2e81nDjzuQpzmiKKgeG4IAX1csKDsFB28gv9NH-Zxjvo?e=daaYoQ"
   },
   "links": {
     "releaseNotesUrl": "https://github.com/your-org/usfa-extension/releases/latest",
     "helpUrl": "https://your-internal-wiki/usfa-extension-update-guide"
   },
-  "message": "v2.9.38（9/20）：修正 Appointment BPF Result／Reason 配對，並統一 Personal Notes 的 Open Opportunities 與 Invoiced Sales KPI 分組。",
+  "message": "v2.9.39（10/5）：Invoiced Sales KPI 加入 MTD Daily Ordered Sales，並增強 Contact 跟進、Account Notes 及 Mini Quotation。",
   "highlights": [
-    "【9/20】✅ Appointment BPF Bulk Edit／Complete 每行 Result 與 Reason 正確配對",
-    "【9/20】🧹 移除 Open Opportunities／Invoiced Sales KPI 方括號技術標記",
-    "【9/20】📦 多行 Customer Need、商品資料及 Expected Close Date 保持同組並清理舊殘留",
-    "【9/20】🗓️ 月份銷售固定顯示 01 至當前月份，包括 0 銷售月份",
-    "【9/20】➕➖ 月份增長／流失以 +／- 百分比清晰顯示",
-    "【9/20】🧩 Personal Notes 原生 Activity Grid 空白 cell 自動補載",
-    "【9/20】🚫 Exclusion dates 支援 Mon 至 Sun weekday 排除",
-    "【9/20】📈 Product 增長／流失 Top 5 及 Section Top 3 對比",
-    "【9/20】✂️ Personal Notes 寫入內容強制控制於 2,000 字內",
-    "【9/20】📅 Auto Schedule 逐 Account 更新 Invoiced Sales KPI",
-    "【9/20】📊 Bulk Create 逐 Account 寫入專屬 Invoiced Sales KPI",
-    "【9/19】🔄 每次排程重新檢查 Open Opportunity 狀態"
+    "【10/5】📅 MTD Daily Ordered Sales 取代當月 Invoiced snapshot，避免重複計算",
+    "【10/5】📊 KPI Notes 新增 MTD Sales、Ordered data through 及合併後 Margin",
+    "【10/5】📥 支援 Power BI metadata header、HK 日期及 Excel serial 日期",
+    "【10/5】👤 Contact 跟進新增常用進度、下一步及摺疊分類",
+    "【10/5】🧪 新增 Sample／Demo／Trial 及 Payment／Credit 跟進資料",
+    "【10/5】📣 新增 Promotion／BCC Email／Flyer／Flash Offer 記錄",
+    "【10/5】📝 Account Notes 更新要求改為精簡 point form",
+    "【10/5】🧾 修正 Mini Quotation APPLY 後無法關閉視窗"
   ]
 }
