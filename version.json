@@ -1,26 +1,28 @@
 {
   "channel": "prod",
-  "latestVersion": "2.9.39",
+  "latestVersion": "2.9.73",
   "minSupportedVersion": "2.7.4",
   "forceUpdate": false,
-  "publishedAt": "2026-10-05T10:33:10+08:00",
+  "publishedAt": "2026-11-11T15:11:40+08:00",
   "download": {
     "label": "下載最新 USFA Extension",
-    "url": "https://lyreco-my.sharepoint.com/:u:/p/chchan/IQD2e81nDjzuQpzmiKKgeG4IAX1csKDsFB28gv9NH-Zxjvo?e=daaYoQ"
+    "url": "https://lyreco-my.sharepoint.com/:u:/p/chchan/IQDiHU0QWq_PSrgKrvNKtaqiAcQsFSNytLdmKwtPTxFB9qQ?e=NigaEX"
   },
-  "links": {
-    "releaseNotesUrl": "https://github.com/your-org/usfa-extension/releases/latest",
-    "helpUrl": "https://your-internal-wiki/usfa-extension-update-guide"
-  },
-  "message": "v2.9.39（10/5）：Invoiced Sales KPI 加入 MTD Daily Ordered Sales，並增強 Contact 跟進、Account Notes 及 Mini Quotation。",
+  "message": "v2.9.73（11/10–11/11 共 33 個更新）：跟 USFA 11 月 9 日新 Sales Objectives；Bulk Create／Auto Schedule 大幅改善；Order Details 可即場聯絡客人；修正日期早一日同多個錯誤。",
   "highlights": [
-    "【10/5】📅 MTD Daily Ordered Sales 取代當月 Invoiced snapshot，避免重複計算",
-    "【10/5】📊 KPI Notes 新增 MTD Sales、Ordered data through 及合併後 Margin",
-    "【10/5】📥 支援 Power BI metadata header、HK 日期及 Excel serial 日期",
-    "【10/5】👤 Contact 跟進新增常用進度、下一步及摺疊分類",
-    "【10/5】🧪 新增 Sample／Demo／Trial 及 Payment／Credit 跟進資料",
-    "【10/5】📣 新增 Promotion／BCC Email／Flyer／Flash Offer 記錄",
-    "【10/5】📝 Account Notes 更新要求改為精簡 point form",
-    "【10/5】🧾 修正 Mini Quotation APPLY 後無法關閉視窗"
+    "【11/10】跟 USFA 11/9 公告：新版 Sales Objectives、2nd Objective、Linked Opportunity",
+    "【11/10】Fact Finding 問卷跟 USFA 排列，新增 Contact Management 分頁",
+    "【11/10】Bulk Edit Appointment：逐行改 Objectives／Linked Opp，Result 同 Reason 合併",
+    "【11/10】⚡ 設定預設、快捷鍵、Shift+Click 範圍選取、Toast 取代 alert",
+    "【11/11】⚠️ 修正 Opportunity Close／Starting／Ending Date 預設早一日（重要）",
+    "【11/11】版面 2.0；Subject 模板：拜訪類型、佔位符、即時預覽",
+    "【11/11】Bulk Create：Invoiced Sales KPI 狀態、Quality Objective",
+    "【11/11】Existing Opportunity：逐個記錄揀 Linked Opp（只列 Open），冇就即場新建",
+    "【11/11】結果視窗（Appointment／Opp）：🔁 只重試失敗、↩️ 撤回今次建立、📋 複製報告",
+    "【11/11】建立前查重複約會；Auto Schedule 提示撞時間，略過嘅 Action Plan 會列明",
+    "【11/11】🛒 Order Details：即場打電話／WhatsApp／Email 客人（落單人、Primary Contact）",
+    "【11/11】修正 Fact Find「makeCrmRecordUrl is not defined」等 5 個錯誤",
+    "【11/11】Extension 更新後提示按 F5，唔再出「Extension context invalidated」",
+    "【11/11】確認視窗唔再鎖死畫面（Enter 確定、Esc 取消）"
   ]
 }
