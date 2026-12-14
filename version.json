@@ -1,28 +1,30 @@
 {
   "channel": "prod",
-  "latestVersion": "2.9.73",
-  "minSupportedVersion": "2.7.4",
-  "forceUpdate": false,
-  "publishedAt": "2026-11-11T15:11:40+08:00",
+  "latestVersion": "2.9.74",
+  "minSupportedVersion": "2.9.74",
+  "forceUpdate": true,
+  "publishedAt": "2026-12-15T04:34:21+08:00",
   "download": {
     "label": "下載最新 USFA Extension",
-    "url": "https://lyreco-my.sharepoint.com/:u:/p/chchan/IQDiHU0QWq_PSrgKrvNKtaqiAcQsFSNytLdmKwtPTxFB9qQ?e=NigaEX"
+    "url": "https://lyreco-my.sharepoint.com/:u:/p/chchan/cQqZtezX64eTT7xG_zESgSCoEgUD-5olHixpwEPeGvTZQUMlFw"
   },
-  "message": "v2.9.73（11/10–11/11 共 33 個更新）：跟 USFA 11 月 9 日新 Sales Objectives；Bulk Create／Auto Schedule 大幅改善；Order Details 可即場聯絡客人；修正日期早一日同多個錯誤。",
+  "message": "v2.9.74 已推出。請下載新版，更新後再使用 USFA Helper。",
   "highlights": [
-    "【11/10】跟 USFA 11/9 公告：新版 Sales Objectives、2nd Objective、Linked Opportunity",
-    "【11/10】Fact Finding 問卷跟 USFA 排列，新增 Contact Management 分頁",
-    "【11/10】Bulk Edit Appointment：逐行改 Objectives／Linked Opp，Result 同 Reason 合併",
-    "【11/10】⚡ 設定預設、快捷鍵、Shift+Click 範圍選取、Toast 取代 alert",
-    "【11/11】⚠️ 修正 Opportunity Close／Starting／Ending Date 預設早一日（重要）",
-    "【11/11】版面 2.0；Subject 模板：拜訪類型、佔位符、即時預覽",
-    "【11/11】Bulk Create：Invoiced Sales KPI 狀態、Quality Objective",
-    "【11/11】Existing Opportunity：逐個記錄揀 Linked Opp（只列 Open），冇就即場新建",
-    "【11/11】結果視窗（Appointment／Opp）：🔁 只重試失敗、↩️ 撤回今次建立、📋 複製報告",
-    "【11/11】建立前查重複約會；Auto Schedule 提示撞時間，略過嘅 Action Plan 會列明",
-    "【11/11】🛒 Order Details：即場打電話／WhatsApp／Email 客人（落單人、Primary Contact）",
-    "【11/11】修正 Fact Find「makeCrmRecordUrl is not defined」等 5 個錯誤",
-    "【11/11】Extension 更新後提示按 F5，唔再出「Extension context invalidated」",
-    "【11/11】確認視窗唔再鎖死畫面（Enter 確定、Esc 取消）"
+    "【12/15】強制更新（v2.9.74）",
+    "【12/15】Auto Schedule 可用日曆或日期捷徑揀開始日，亦可設定每星期跳過嘅平日同指定排除日。",
+    "【12/15】Bulk Create／Edit Opportunity 更新 Type、Optional Attributes 同結案欄位。支援逐行 Won／Lost、BPF 必填提示及收入計算。",
+    "【12/12】Auto Schedule 支援截止日期、自動計每日目標、單日預覽、Action Plan 揀 Sales Rep 同路線地圖。",
+    "【12/12】批量結案可按 Final Offer 附件狀態推進 BPF；重新載入 Helper 後會提示刷新 CRM 分頁。",
+    "【12/03】智能排程按地區同距離分組面訪，避開現有約會，預留交通、午飯同收工時間。",
+    "【11/28】Territory Management 可搜尋及篩選 Partner Sales Teams、預覽批量 Geo Zone 指派，同編輯各區每月到訪週次。",
+    "【11/28】Sales Tours 按 Geo Zone 同拜訪規則排班，可先分區、按最後落單日排序及建議同區補位。Auto Schedule／Bulk Create 可設定每日目標並自動調整每筆時間。",
+    "【11/16】Update Data 電郵先預覽及核對改動，表格並列原值同新值，可複製內文或開 Outlook／Gmail 草稿。",
+    "【11/11】Order Details 可即場打電話、WhatsApp 或寄電郵俾落單人同 Primary Contact。",
+    "【11/11】Bulk Create／Auto Schedule 加入 KPI、Quality Objective、Open Linked Opportunity、重複約會檢查、撞期提示同略過原因。",
+    "【11/11】批量結果可只重試失敗、撤回本次建立或複製報告。修正 Opportunity 日期早一日及 Fact Find 等錯誤。",
+    "【11/10–11/11】新版面、設定預設、Subject 模板即時預覽、快捷鍵、Shift+Click 同 Toast 提示。",
+    "【11/10】跟 USFA 新 Sales Objectives、2nd Objective 同 Linked Opportunity；Bulk Edit Appointment 可逐行改 Objectives，合併 Result 同 Reason。",
+    "【11/10】Fact Finding 問卷跟返 USFA 排列，加入 Contact Management 分頁同 Partner Contact 搜尋。",
+    "【10/25】Contact Lookup 可選擇包含 Inactive Contact。"
   ]
 }
