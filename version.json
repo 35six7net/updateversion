@@ -1,6 +1,6 @@
 {
   "channel": "prod",
-  "latestVersion": "2.9.74",
+  "latestVersion": "2.9.75",
   "minSupportedVersion": "2.9.74",
   "forceUpdate": true,
   "publishedAt": "2026-12-15T04:34:21+08:00",
